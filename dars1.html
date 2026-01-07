@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<title>1-dars | To‘plamlar Nazariyasi</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    line-height: 1.6;
+}
+header {
+    background: #2563eb;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+.card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+h2 {
+    color: #2563eb;
+}
+ul {
+    margin-left: 20px;
+}
+button {
+    padding: 8px 15px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 5px 5px 5px 0;
+    display: inline-block;
+    min-width: 80px;
+    text-align: center;
+}
+button:hover {
+    background: #1d4ed8;
+}
+.result {
+    margin-top: 10px;
+    font-weight: bold;
+}
+.image-center {
+    text-align: center;
+    margin-top: 15px;
+}
+.image-center img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <h1>1-dars: To‘plamlar Nazariyasi</h1>
+    <p>I Bob – To‘plamlar nazariyasi va matematik mantiq elementlari</p>
+</header>
+
+<div class="container">
+
+    <!-- Video dars -->
+    <div class="card">
+        <h2>🎥 Video dars</h2>
+        <iframe width="100%" height="350"
+        src="https://www.youtube.com/embed/XugD2BgoyxA"
+        allowfullscreen></iframe>
+    </div>
+
+</body>
+</html>
+    <!-- MATN -->
+    <div class="card">
+        <h2>1-dars: TO‘PLAMLAR VA ULARNING XOSSALARI. TO‘PLAMLAR ORASIDAGI MUNOSABATLAR. TO‘PLAMLAR USTIDA AMALLAR.</h2>
+        <p>TO‘PLAM HAQIDA TUSHUNChA</p>
+   <p>To‘plam eng muhim matematik tushunchalardan biridir. Bu tushuncha matematika faniga to‘plamlar nazariyasining asoschisi bo‘lgan nemis matematigi Georg Kantor (1845-1918) tomonidan kiritilgan.</p>
+     <p>o‘plam tushunchasi matematikaning boshlang‘ich(ta’riflanmaydigan)  tushunchalaridan biridir. U chekli yoki cheksiz ko‘p obyektlar(narsalar, buyumlar, shaxslar va h.k.) ni birgalikda bir butun deb qarash natijasida vujudga keladi. Misol uchun sinfdagi o‘quvchilar to‘plami, natural sonlar to‘plami, kutubxonadagi kitoblar to‘plami kabi. </p>
+    <p>To‘plamlar odatda lotin alifbosining bosh harflari bilan, uning elementlari esa shu alifboning kichik harflari bilan belgilanadi.</p>
+    <p>Masalan: A{a,b,c,d} yozuvi A to‘plam a, b, c, d elementlardan tashkil topganligini bildiradi.</p>
+   <p>x element  X  to‘plamga tegishli ekanligi     ko‘rinishda, tegishli emasligi esa     ko‘rinishda belgilash qabul qilingan. 
+   </p>
+     <p> Elementlari soniga bog‘liq holda to‘plamlar chekli va cheksiz  to‘plamlarga
+    ajratiladi. Elementlari soni chekli bo‘lgan to‘plam chekli to‘plam, elementlari soni cheksiz bo‘lgan to‘plam cheksiz to‘plam deyiladi. </p>
+
+<iframe 
+  src="https://www.desmos.com/calculator/j0sikvwd8k" 
+  width="600" height="400" style="border:1px solid #ccc;">
+</iframe>
+        <img src="images/rasm.png" width="300">
+        <p><em>Rasm nomini o‘zing almashtirasan</em></p>
+    </div>
+
+    <!-- TEST -->
+    <div class="card test">
+      
+
+<h1>📚 Test: To‘plamlar Nazariyasi</h1>
+
+<div class="card">
+    <h2>1) To‘plamlar bo‘sh to‘plam nima?</h2>
+    <div class="button-group">
+        <button onclick="checkAnswer(this, true)">A</button>
+        <button onclick="checkAnswer(this, false)">B</button>
+        <button onclick="checkAnswer(this, false)">C</button>
+        <button onclick="checkAnswer(this, false)">D</button>
+    </div>
+    <div class="result"></div>
+</div>
+
+<div class="card">
+    <h2>2) Universal to‘plam odatda qanday belgilanadi?</h2>
+    <div class="button-group">
+        <button onclick="checkAnswer(this, false)">A nakldhfa</button>
+        <button onclick="checkAnswer(this, true)">Bcgb fd b</button>
+        <button onclick="checkAnswer(this, false)">C</button>
+        <button onclick="checkAnswer(this, false)">D</button>
+    </div>
+    <div class="result"></div>
+</div>
+
+<div class="card">
+    <h2>3) To‘plamlarning kesishmasi qanday belgilanadi?</h2>
+    <div class="button-group">
+        <button onclick="checkAnswer(this, false)">A</button>
+        <button onclick="checkAnswer(this, false)">B</button>
+        <button onclick="checkAnswer(this, true)">C</button>
+        <button onclick="checkAnswer(this, false)">D</button>
+    </div>
+    <div class="result"></div>
+</div>
+
+<script>
+function checkAnswer(button, isCorrect) {
+    // Shu test kartasini topish
+    const card = button.closest('.card');
+    const resultDiv = card.querySelector('.result');
+    if (isCorrect) {
+        resultDiv.style.color = 'green';
+        resultDiv.innerText = "✅ To‘g‘ri javob!";
+    } else {
+        resultDiv.style.color = 'red';
+        resultDiv.innerText = "❌ Noto‘g‘ri javob!";
+    }
+}
+</script>
+<div class="card">
+    <h2>1) To‘plamlar bo‘sh to‘plam nima?</h2>
+    <div class="button-group">
+        <button onclick="checkAnswer(this, true)">A</button>
+        <button onclick="checkAnswer(this, false)">B</button>
+        <button onclick="checkAnswer(this, false)">C</button>
+        <button onclick="checkAnswer(this, false)">D</button>
+    </div>
+    <div class="result"></div>
+</div>
+
+<div class="card">
+    <h2>2) Universal to‘plam odatda qanday belgilanadi?</h2>
+    <div class="button-group">
+        <button onclick="checkAnswer(this, false)">A</button>
+        <button onclick="checkAnswer(this, true)">B</button>
+        <button onclick="checkAnswer(this, false)">C</button>
+        <button onclick="checkAnswer(this, false)">D</button>
+    </div>
+    <div class="result"></div>
+</div>
+
+<div class="card">
+    <h2>3) To‘plamlarning kesishmasi qanday belgilanadi?</h2>
+    <div class="button-group">
+        <button onclick="checkAnswer(this, false)">A</button>
+        <button onclick="checkAnswer(this, false)">B</button>
+        <button onclick="checkAnswer(this, true)">C</button>
+        <button onclick="checkAnswer(this, false)">D</button>
+    </div>
+    <div class="result"></div>
+</div>
+
+<script>
+function checkAnswer(button, isCorrect) {
+    // Shu test kartasini topish
+    const card = button.closest('.card');
+    const resultDiv = card.querySelector('.result');
+    if (isCorrect) {
+        resultDiv.style.color = 'green';
+        resultDiv.innerText = "✅ To‘g‘ri javob!";
+    } else {
+        resultDiv.style.color = 'red';
+        resultDiv.innerText = "❌ Noto‘g‘ri javob!";
+    }
+}
+</script>
+<div class="card">
+    <h2>1) To‘plamlar bo‘sh to‘plam nima?</h2>
+    <div class="button-group">
+        <button onclick="checkAnswer(this, true)">A</button>
+        <button onclick="checkAnswer(this, false)">B</button>
+        <button onclick="checkAnswer(this, false)">C</button>
+        <button onclick="checkAnswer(this, false)">D</button>
+    </div>
+    <div class="result"></div>
+</div>
+
+<div class="card">
+    <h2>2) Universal to‘plam odatda qanday belgilanadi?</h2>
+    <div class="button-group">
+        <button onclick="checkAnswer(this, false)">A</button>
+        <button onclick="checkAnswer(this, true)">B</button>
+        <button onclick="checkAnswer(this, false)">C</button>
+        <button onclick="checkAnswer(this, false)">D</button>
+    </div>
+    <div class="result"></div>
+</div>
+
+<div class="card">
+    <h2>3) To‘plamlarning kesishmasi qanday belgilanadi?</h2>
+    <div class="button-group">
+        <button onclick="checkAnswer(this, false)">A</button>
+        <button onclick="checkAnswer(this, false)">B</button>
+        <button onclick="checkAnswer(this, true)">C</button>
+        <button onclick="checkAnswer(this, false)">D</button>
+    </div>
+    <div class="result"></div>
+</div>
+
+<script>
+function checkAnswer(button, isCorrect) {
+    // Shu test kartasini topish
+    const card = button.closest('.card');
+    const resultDiv = card.querySelector('.result');
+    if (isCorrect) {
+        resultDiv.style.color = 'green';
+        resultDiv.innerText = "✅ To‘g‘ri javob!";
+    } else {
+        resultDiv.style.color = 'red';
+        resultDiv.innerText = "❌ Noto‘g‘ri javob!";
+    }
+}
+</script>
+<div class="card">
+    <h2>1) To‘plamlar bo‘sh to‘plam nima?</h2>
+    <div class="button-group">
+        <button onclick="checkAnswer(this, true)">A</button>
+        <button onclick="checkAnswer(this, false)">B</button>
+        <button onclick="checkAnswer(this, false)">C</button>
+        <button onclick="checkAnswer(this, false)">D</button>
+    </div>
+    <div class="result"></div>
+</div>
+
+<div class="card">
+    <h2>2) Universal to‘plam odatda qanday belgilanadi?</h2>
+    <div class="button-group">
+        <button onclick="checkAnswer(this, false)">A</button>
+        <button onclick="checkAnswer(this, true)">B</button>
+        <button onclick="checkAnswer(this, false)">C</button>
+        <button onclick="checkAnswer(this, false)">D</button>
+    </div>
+    <div class="result"></div>
+</div>
+
+<div class="card">
+    <h2>3) To‘plamlarning kesishmasi qanday belgilanadi?</h2>
+    <div class="button-group">
+        <button onclick="checkAnswer(this, false)">A</button>
+        <button onclick="checkAnswer(this, false)">B</button>
+        <button onclick="checkAnswer(this, true)">C</button>
+        <button onclick="checkAnswer(this, false)">D</button>
+    </div>
+    <div class="result"></div>
+</div>
+
+<script>
+function checkAnswer(button, isCorrect) {
+    // Shu test kartasini topish
+    const card = button.closest('.card');
+    const resultDiv = card.querySelector('.result');
+    if (isCorrect) {
+        resultDiv.style.color = 'green';
+        resultDiv.innerText = "✅ To‘g‘ri javob!";
+    } else {
+        resultDiv.style.color = 'red';
+        resultDiv.innerText = "❌ Noto‘g‘ri javob!";
+    }
+}
+</script>
+</body>
+</html>
+
